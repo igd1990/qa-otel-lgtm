@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Env
+.env
+
+# Containers
+*.log
+prometheus_data/
+tempo_data/
+
+# OS
+.DS_Store
